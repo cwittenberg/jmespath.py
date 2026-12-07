@@ -79,12 +79,6 @@ This is useful if you're going to use the same jmespath expression to
 search multiple documents.  This avoids having to reparse the
 JMESPath expression each time you search a new document.
 
-Run it now, within your browser:
-
-.. image:: https://env.now/badges/run-now.svg
-   :target: https://env.now/bash+python/gh/jmespath/jmespath.py?entrypoint=bootup.run
-   :alt: Run now on env.now
-
 Options
 -------
 
